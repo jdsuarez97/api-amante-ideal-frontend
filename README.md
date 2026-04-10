@@ -164,21 +164,9 @@ Estos documentos permiten dejar evidencia de:
 - los prompts utilizados para orientar la generación del código
 - la trazabilidad del proceso de construcción
 
-## Consideraciones de entrega
-
-Esta entrega prioriza:
-
-- simplicidad de implementación
-- claridad estructural
-- separación respecto al backend
-- correspondencia exacta con el enunciado
-- trazabilidad documental del proceso de generación con IA
-
-No se incluyen afirmaciones de ejecución local, validación manual o pruebas no realizadas como parte de esta entrega.
-
 ## Repositorio relacionado
 
 Este frontend forma parte de una solución dividida en dos repositorios:
 
-- backend REST con Node.js + Express + MongoDB
-- frontend React con client side rendering
+- backend REST con Node.js + Express + MongoDB https://github.com/jdsuarez97/api-amante-ideal-backend
+- frontend React con client side rendering 
