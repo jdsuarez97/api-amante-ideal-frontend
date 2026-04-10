@@ -1,3 +1,6 @@
+- Daniela Suarez Quiros
+- Victoria Molina Martinez
+
 # API Amante Ideal - Frontend
 
 ## Descripción general
